@@ -49,6 +49,8 @@ No network exposure: port 9999 is never forwarded externally
 
 
 ## Installation
+### adjust your home assistant path and phone sensor in agent-message.sh
+
 ### Step 1 —>  Install Dependencies
 
 `pip install pyotp qrcode --break-system-packages`
