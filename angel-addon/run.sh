@@ -24,8 +24,6 @@ print(f'{secret}|{uri}')
     TOTP_URI=$(echo "$TOTP_INFO" | cut -d'|' -f2)
     
     # Guardar el secreto generado en el archivo de opciones de HA (opcional, pero útil)
-    # Nota: Modificar las opciones directamente puede ser complicado, 
-    # así que lo guardamos en /data para que el agente lo lea de ahí.
     echo "$TOTP_SECRET" > /data/agent-secret.txt
     chmod 600 /data/agent-secret.txt
     
@@ -33,14 +31,7 @@ print(f'{secret}|{uri}')
     
     # Enviar notificación a Home Assistant con el QR y el secreto
     if [ -n "$HA_NOTIFY_SERVICE" ]; then
-        # Usamos la API de supervisor para llamar al servicio de notificación
-        # Enviamos la imagen del QR usando un servicio de generación de QR externo o local
-        # Para simplificar y asegurar que funcione sin dependencias externas, enviaremos el texto y un enlace a un generador de QR.
-        
-        # Codificar la URI para que sea segura en la URL
         ENCODED_URI=$(python3 -c "import urllib.parse; print(urllib.parse.quote('$TOTP_URI'))")
-        
-        # URL de la API de Google Charts para generar el QR (Alternativa: quickchart.io)
         QR_IMAGE_URL="https://quickchart.io/qr?text=${ENCODED_URI}&size=400"
         
         curl -s -X POST \
@@ -58,7 +49,6 @@ print(f'{secret}|{uri}')
         bashio::log.warning "No se ha configurado 'ha_notify_service'. No se pudo enviar la notificación con el QR."
     fi
 else
-    # Si el usuario ya lo configuró desde el panel, lo guardamos en /data
     echo "$TOTP_SECRET" > /data/agent-secret.txt
     chmod 600 /data/agent-secret.txt
     bashio::log.info "Usando el secreto TOTP configurado desde el panel."
