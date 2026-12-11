@@ -8,26 +8,18 @@ arch:
   - armv7
 startup: application
 boot: auto
-init: false # No usaremos el sistema de init S6 para simplificar, usaremos un solo script.
-
-# --- Opciones de configuración visibles en el panel ---
+init: false
+full_access: true
+host_network: true
+homeassistant_api: true  # <--- IMPORTANTE: Permite enviar notificaciones a HA
+map:
+  - config:rw
+  - share:rw
 options:
-  totp_secret: "" # Vacío por defecto, el usuario lo rellena
-  ha_notify_service: "notify.mobile_app_tu_telefono" # El usuario lo cambia
+  totp_secret: "" # Vacío por defecto para activar la generación automática
+  ha_notify_service: "notify.mobile_app_tu_telefono" 
   log_level: "info"
 schema:
-  totp_secret: "password" # Campo de contraseña para el secreto
+  totp_secret: "password"
   ha_notify_service: "str"
   log_level: "list(trace|debug|info|warning|error)"
-
-# --- Permisos y acceso al sistema ---
-# ADVERTENCIA: Otorgar estos permisos es necesario para el propósito del add-on,
-# pero reduce la puntuación de seguridad del add-on.
-full_access: true # O alternativamente, usar 'privileged' con las capacidades específicas.
-# privileged:
-#   - SYS_ADMIN
-#   - NET_ADMIN
-host_network: true # Necesario si Asterisk y HA deben comunicarse en la misma red.
-map:
-  - config:rw # Para que pueda escribir notificaciones o leer archivos de HA si es necesario.
-  - share:rw
