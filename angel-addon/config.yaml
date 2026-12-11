@@ -1,5 +1,5 @@
 name: "Angel Sudo Agent"
-version: "2.3.1"
+version: "2.3.2"
 slug: "angel-sudo-agent"
 description: "Agente seguro para ejecutar comandos root vía TOTP a través de SIP"
 arch:
