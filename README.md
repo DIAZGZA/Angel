@@ -188,6 +188,15 @@ Los comandos se ejecutan sin timeout. Ten cuidado con comandos que podrían ejec
 
 El historial de trabajos se almacena en memoria. Reiniciar el agente borra el historial.
 
+
+
+# 🛡 Angel Sudo Agent (Home Assistant Add-on)
+
+> **Créditos y Agradecimientos:** 
+> Este Add-on es una adaptación y empaquetado para Home Assistant OS del excelente trabajo original de **[@carlostkd](https://github.com/carlostkd)**. Puedes encontrar su repositorio original aquí: [https://github.com/carlostkd/Angel](https://github.com/carlostkd/Angel). ¡Gracias por sentar las bases de este proyecto!
+
+## Ejecución segura de comandos Root vía SIP con autenticación TOTP
+...
 📜 Licencia
 Este proyecto es de código abierto y está disponible para que lo uses, modifiques y distribuyas libremente.
 
