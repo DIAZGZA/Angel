@@ -3,7 +3,9 @@ FROM $BUILD_FROM
 
 # Instalar dependencias
 RUN apk add --no-cache python3 py3-pip bash curl
-RUN pip3 install --no-cache-dir pyotp qrcode
+
+# AÑADIR EL FLAG --break-system-packages
+RUN pip3 install --no-cache-dir --break-system-packages pyotp qrcode
 
 # Copiar la carpeta rootfs (esto meterá los scripts automáticamente en /usr/bin/)
 COPY rootfs /
