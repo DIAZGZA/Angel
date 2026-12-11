@@ -47,8 +47,15 @@ Notificación Push a tu HA ← Escribe resultado en archivo
 
 ⚡ Hilos por trabajo: Los comandos largos no bloquean el servidor, permitiendo múltiples operaciones.
 
-🚀 Instalación
-Al ser un Add-on, la instalación se realiza directamente desde Home Assistant:
+
+## 🚀 Instalación
+
+Haz clic en el botón de abajo para agregar este repositorio a tu tienda de Home Assistant con un solo clic:
+
+[![Abrir tu instancia de Home Assistant y mostrar el diálogo para agregar un repositorio de add-ons con una URL específica ya rellenada.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FDIAZGZA%2FAngel)
+
+### Instalación Manual
+Si el botón no funciona, también puedes seguir estos pasos:
 
 Ve a Ajustes > Complementos > Tienda de Complementos.
 
@@ -59,6 +66,7 @@ Añade la URL de este repositorio: https://github.com/DIAZGZA/Angel
 Busca el Add-on llamado Angel Sudo Agent y haz clic en Instalar.
 
 Una vez instalado, ve a la pestaña Configuración del Add-on.
+
 
 ⚙️ Configuración desde el Panel
 Una vez instalado, ve a la pestaña Configuración del Add-on. Verás las siguientes opciones:
