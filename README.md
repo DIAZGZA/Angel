@@ -18,6 +18,8 @@ Cada comando requiere un **PIN de 6 dígitos** generado por tu aplicación de au
 
 ---
 
+[![Abrir tu instancia de Home Assistant y mostrar el diálogo para agregar un repositorio de add-ons con una URL específica ya rellenada.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FDIAZGZA%2FAngel)
+
 ## 🏗 Arquitectura
 
 El flujo de comunicación es el siguiente:
