@@ -11,7 +11,9 @@ boot: auto
 init: false
 full_access: true
 host_network: true
-homeassistant_api: true  # <--- IMPORTANTE: Permite enviar notificaciones a HA
+homeassistant_api: true  # Ya lo tenías
+hassio_api: true         # <--- AÑADE ESTO
+hassio_role: admin       # <--- AÑADE ESTO (o prueba con 'manager')
 map:
   - config:rw
   - share:rw
