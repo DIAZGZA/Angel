@@ -1,3 +1,8 @@
+## 2.3.5
+- **Corregido:** Solucionado definitivamente el error `ERROR: Unable to access the API, forbidden`.
+- **Cambiado:** Modificado el shebang de `run.sh` a `#!/usr/bin/with-contenv bashio` para garantizar que la variable de entorno `SUPERVISOR_TOKEN` esté disponible al llamar a la API de Home Assistant.
+- **Mejorado:** Ahora la notificación con el código QR de configuración inicial se envía correctamente en el primer arranque.
+
 ## 2.3.4
 - **Corregido:** Solucionado el error `ERROR: Unable to access the API, forbidden` que impedía el envío de notificaciones.
 - **Añadido:** Nuevos permisos `hassio_api: true` y `hassio_role: admin` en el `config.yaml` para permitir la comunicación con la API del Supervisor de Home Assistant.
