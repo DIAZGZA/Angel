@@ -7,6 +7,8 @@
   [![License](https://img.shields.io/badge/License-Open%20Source-green?style=for-the-badge)](LICENSE)
 </div>
 
+[![Abrir tu instancia de Home Assistant y mostrar el diálogo para agregar un repositorio de add-ons con una URL específica ya rellenada.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FDIAZGZA%2FAngel)
+
 > **Créditos y Agradecimientos:** 
 > Este Add-on es una adaptación y empaquetado para Home Assistant OS del excelente trabajo original de **[@carlostkd](https://github.com/carlostkd)**. Puedes encontrar su repositorio original aquí: [https://github.com/carlostkd/Angel](https://github.com/carlostkd/Angel). ¡Gracias por sentar las bases de este proyecto!
 
