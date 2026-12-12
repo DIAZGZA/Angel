@@ -1,3 +1,7 @@
+## 2.3.7
+- **Corregido:** Solucionado el error `ModuleNotFoundError: No module named 'PIL'` que impedía la generación de la imagen del código QR.
+- **Añadido:** Dependencia `Pillow` al `Dockerfile` para permitir que la librería `qrcode` genere imágenes PNG de forma nativa.
+
 ## 2.3.6
 - **Mejorado:** La notificación de configuración inicial ahora se muestra como una **notificación persistente en el panel lateral de Home Assistant**, incluyendo el código QR visible directamente en la interfaz.
 - **Añadido:** Generación local de la imagen del código QR, guardada en `/config/www/totp_qr.png`, para evitar dependencias de servicios externos.
