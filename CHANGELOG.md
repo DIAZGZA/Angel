@@ -1,3 +1,7 @@
+## 2.3.4
+- **Corregido:** Solucionado el error `ERROR: Unable to access the API, forbidden` que impedía el envío de notificaciones.
+- **Añadido:** Nuevos permisos `hassio_api: true` y `hassio_role: admin` en el `config.yaml` para permitir la comunicación con la API del Supervisor de Home Assistant.
+
 ## 2.3.2
 - **Corregido:** Error de sintaxis en la primera línea de `run.sh` (faltaba la barra en `#!/usr/bin/env bashio`) que impedía la ejecución correcta de los comandos `bashio::config` y `bashio::log`.
 - **Corregido:** Solucionado el error `ERROR: Unable to access the API, forbidden` añadiendo el permiso `homeassistant_api: true` en el `config.yaml`.
