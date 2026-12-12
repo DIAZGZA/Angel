@@ -1,4 +1,9 @@
+## 2.3.6
+- **Mejorado:** La notificación de configuración inicial ahora se muestra como una **notificación persistente en el panel lateral de Home Assistant**, incluyendo el código QR visible directamente en la interfaz.
+- **Añadido:** Generación local de la imagen del código QR, guardada en `/config/www/totp_qr.png`, para evitar dependencias de servicios externos.
+- **Mantenido:** La notificación push al móvil sigue siendo opcional (si se configura `ha_notify_service`), mostrando tanto el QR como el secreto en texto.
 ## 2.3.5
+
 - **Corregido:** Solucionado definitivamente el error `ERROR: Unable to access the API, forbidden`.
 - **Cambiado:** Modificado el shebang de `run.sh` a `#!/usr/bin/with-contenv bashio` para garantizar que la variable de entorno `SUPERVISOR_TOKEN` esté disponible al llamar a la API de Home Assistant.
 - **Mejorado:** Ahora la notificación con el código QR de configuración inicial se envía correctamente en el primer arranque.
