@@ -11,9 +11,9 @@ boot: auto
 init: false
 full_access: true
 host_network: true
-homeassistant_api: true  # Ya lo tenías
-hassio_api: true         # <--- AÑADE ESTO
-hassio_role: admin       # <--- AÑADE ESTO (o prueba con 'manager')
+homeassistant_api: true
+hassio_api: true          # <--- AÑADE ESTO
+hassio_role: admin        # <--- AÑADE ESTO (o prueba con 'manager' si 'admin' es demasiado)
 map:
   - config:rw
   - share:rw
